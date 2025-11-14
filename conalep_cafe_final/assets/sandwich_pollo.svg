@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='300' height='220' viewBox='0 0 300 220'>
+  <rect width='100%' height='100%' rx='12' fill='#ffffff' stroke='#e6f3ec'/>
+  <text x='20' y='30' font-size='18' font-weight='700' fill='#0b4f2c'>Sandwich de Pollo</text>
+  <g transform='translate(20,40)'>
+    <rect x='20' y='30' width='160' height='36' rx='8' fill='#f2c57c'/><rect x='24' y='42' width='152' height='12' rx='6' fill='#d18b3b'/>
+  </g>
+  <text x='20' y='200' font-size='12' fill='#444'>Pollo a la plancha, lechuga y aderezo casero.</text>
+</svg>
